@@ -13,3 +13,5 @@ print(f'Назва книги: {book_profile['title']}\nАвтор книги: {
 print(f'Видавництво: {book_profile["publisher_info"]["name"]}')
 
 print(f'Книга "{book_profile['title']}" автора {book_profile['author']} була видана у місті {book_profile['publisher_info']['city']}')
+
+print(book_profile.get('year', 'Рік видання невідомий'))
