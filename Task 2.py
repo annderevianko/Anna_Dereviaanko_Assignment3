@@ -7,3 +7,11 @@ deposit_account = {
 }
 suma_per = deposit_account['balance'] * deposit_account['interest_rate']
 print(f'Сума нарахованих відсотків за рік: {suma_per} {deposit_account["currency"]}')
+
+deposit_account["balance"] = deposit_account["balance"] + suma_per
+
+deposit_account['last_update_type'] = "interest accrual"
+
+deposit_account['is_active'] = False
+
+print(deposit_account)
